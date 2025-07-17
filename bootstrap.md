@@ -1,0 +1,1 @@
+curl -s http://192.168.86.83/bootstrap.sh | sudo bash
