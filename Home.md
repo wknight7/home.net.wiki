@@ -18,4 +18,5 @@ lxc.idmap: g 0 100000 1000
 lxc.idmap: g 1000 1000 1000
 lxc.idmap: g 2000 101000 64536```
 
+
 run local.yml on a single host:  ansible-playbook -i inventory -l lily_laptop local.yml
