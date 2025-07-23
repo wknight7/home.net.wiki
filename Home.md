@@ -11,12 +11,14 @@ TTECK github repo for proxmox helper scripts:  [REPO LINK](https://github.com/tt
 
 User Mapping:
 
-```lxc.idmap: u 0 100000 1000
+```
+lxc.idmap: u 0 100000 1000
 lxc.idmap: u 1000 1000 1000
 lxc.idmap: u 2000 101000 64536
 lxc.idmap: g 0 100000 1000
 lxc.idmap: g 1000 1000 1000
-lxc.idmap: g 2000 101000 64536```
+lxc.idmap: g 2000 101000 64536
+```
 
 
 run local.yml on a single host:  ansible-playbook -i inventory -l lily_laptop local.yml
